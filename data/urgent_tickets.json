@@ -1,0 +1,34 @@
+[
+  {
+    "id": "a1b2c3d4",
+    "customerName": "Mona Hassan",
+    "description": "Cannot reset my account password",
+    "priority": 5,
+    "status": "OPEN",
+    "createdAt": "2026-11-25T20:28:58"
+  },
+  {
+    "id": "c3d4e5f6",
+    "customerName": "Lina Fathy",
+    "description": "Dark mode toggle not saving preference",
+    "priority": 5,
+    "status": "OPEN",
+    "createdAt": "2026-11-25T21:28:58"
+  },
+  {
+    "id": "a7b8c9d0",
+    "customerName": "Tarek Ibrahim",
+    "description": "Production API returning 500 errors for all requests",
+    "priority": 5,
+    "status": "OPEN",
+    "createdAt": "2026-11-25T22:08:58"
+  },
+  {
+    "id": "b8c9d0e1",
+    "customerName": "Nour Khaled",
+    "description": "Security concern: suspicious login attempts on account",
+    "priority": 4,
+    "status": "OPEN",
+    "createdAt": "2026-11-25T22:13:58"
+  }
+]
